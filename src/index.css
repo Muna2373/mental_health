@@ -3,52 +3,44 @@
   --bg-card: #0f1e2a;
   --bg-card-hover: #162736;
   --accent-orange: #ff5722;
-  --accent-green: #00e676;
+  /*--accent-green: #00e676;*/
+  /*--accent-green: #42d6b0;*/
+  --accent-green: #35C6B2;
   --text-main: #ffffff;
   --text-muted: #8a9ba8;
   --border-color: rgba(255, 255, 255, 0.08);
+  --border-radius: 20px;
   font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
   color: var(--text-main);
-  background: #02080d;
+  background: var(--bg-dark);
   font-synthesis: none;
   text-rendering: optimizeLegibility;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
-}
-
-* {
-  box-sizing: border-box;
+  --box-sizing: border-box;
+  --padding-bottom: 100px;
+  --text-set: #42d6b0;
+  --text-nav: #a9c5d9;
 }
 
 html,
 body,
 #root {
-  min-width: 320px;
+  min-width: 100%;
   min-height: 100%;
-  margin: 0;
-}
-
-body {
-  min-height: 100vh;
-  background: #02080d;
+  max-width: 100%;
+  max-height: 100%;
+  width: 100%;
+  height: 100%;
+  margin: 0 auto;
+  background-color: var(--bg-dark);
+  /*box-shadow: 0 0 40px rgba(0, 0, 0, 0.8);*/
 }
 
 button,
 textarea {
   font: inherit;
-}
-
-button {
   -webkit-tap-highlight-color: transparent;
-}
-
-#root {
-  width: 100%;
-  max-width: 414px;
-  min-height: 100vh;
-  margin: 0 auto;
-  background-color: var(--bg-dark);
-  box-shadow: 0 0 40px rgba(0, 0, 0, 0.8);
 }
 
 .app-container {
@@ -64,6 +56,31 @@ button {
 .screen-content {
   flex: 1;
   padding: 20px;
+}
+
+.allh1 {
+  display: block;
+  font-size: 2em;
+  margin-block-start: 0.67em;
+  margin-block-end: 0.67em;
+  margin-inline-start: 0px;
+  margin-inline-end: 0px;
+  font-weight: bold;
+  unicode-bidi: isolate;
+  color: var(--text-set);
+  margin: 0px 0px 0px;
+  text-align: center;
+}
+
+.allp {
+  display: block;
+  margin-block-start: 1em;
+  margin-block-end: 1em;
+  margin-inline-start: 0px;
+  margin-inline-end: 0px;
+  unicode-bidi: isolate;
+  margin: 0px 0px 0px;
+  text-align: center;
 }
 
 .card {
@@ -86,18 +103,18 @@ button {
   font-weight: 700;
 }
 
-.btn-primary {
-  width: 100%;
-  padding: 14px 24px;
-  color: var(--text-main);
-  font-size: 16px;
-  font-weight: 600;
-  background-color: var(--accent-orange);
-  border: 0;
-  border-radius: 24px;
-  cursor: pointer;
-  transition: transform 0.1s;
-}
+/*.btn-primary {*/
+/*  width: 100%;*/
+/*  padding: 14px 24px;*/
+/*  color: var(--text-main);*/
+/*  font-size: 16px;*/
+/*  font-weight: 600;*/
+/*  background-color: var(--accent-orange);*/
+/*  border: 0;*/
+/*  border-radius: 24px;*/
+/*  cursor: pointer;*/
+/*  transition: transform 0.1s;*/
+/*}*/
 
 .btn-primary:active {
   transform: scale(0.98);
@@ -108,9 +125,8 @@ button {
   flex-direction: column;
   align-items: center;
   justify-content: center;
-  width: 100%;
   min-height: 100vh;
-  padding: 24px;
+  padding: 20px;
   text-align: center;
 }
 
@@ -120,4 +136,8 @@ button {
 
 .splash-screen p {
   margin: 0;
+}
+
+.page_size {
+  padding-bottom: 100px;
 }

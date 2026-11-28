@@ -5,7 +5,7 @@ import "../components/homepage/Home.css";
 
 function Home() {
     return (
-        <div className="home_page">
+        <div className="page_size">
             <HomeHeader/>
             <BurnVault/>
             <MindfulPortals/>

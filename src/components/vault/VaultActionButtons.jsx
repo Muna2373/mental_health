@@ -6,9 +6,7 @@ function VaultActionButtons({ onSeal, onBurnNow }) {
         <div className="actions-container">
             <button
                 className="btn-primary"
-                onClick={onSeal}
-                style={{ display: 'flex', alignItems: 'center', justifyContent: 'center', gap: '8px', marginBottom: '12px' }}
-            >
+                onClick={onSeal}>
                 <FaFireFlameCurved /> Seal & Schedule Burn
             </button>
 

@@ -4,15 +4,15 @@ import {useState} from "react"
 import '../components/vault/Vault.css'
 import TopNav from "../components/calm/TopNav.jsx";
 import SomaticTags from "../components/vault/SomaticTags.jsx";
+import VaultTitle from "../components/vault/VaultTitle.jsx";
 import AutoDecayProtocol from "../components/vault/AutodecayProtocal.jsx";
 
 function Vault() {
     const [text, setText] = useState('')
     return (
-        <div>
+        <div className="page_size">
             <TopNav/>
-            <h1>Digital Burn Vault</h1>
-            <p>Release your stress and negative thoughts.</p>
+            <VaultTitle/>
             <SomaticTags/>
             <br/>
             <SanctuaryCanvas text={text} setText={setText} />

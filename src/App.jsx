@@ -65,7 +65,7 @@ if (isLoading) {
 
 return (
     <BrowserRouter>
-            <Routes>
+        <Routes>
                 <Route path="/login" element={isAuthenticated ? (<Navigate to="/home" replace />) : (<LoginPage onLoginSuccess={handleAuthSuccess} />)}/>
                 <Route path="/register" element={isAuthenticated ? (<Navigate to="/home" replace />) : (<RegistrationPage onAuthSuccess={handleAuthSuccess} />)}/>
                 <Route path="/" element={isAuthenticated ? (<Navigate to="/home" replace />) : (<Navigate to="/login" replace />)}/>
@@ -76,7 +76,7 @@ return (
                 <Route path="/profile" element={<ProtectedRoute isAuthenticated={isAuthenticated}><Profile user={currentUser} onLogout={handleLogout} /></ProtectedRoute>}/>
                 <Route path="*" element={<Navigate to={isAuthenticated ? "/home" : "/login"} replace />}/>
             </Routes>
-            {isAuthenticated && <BottomNavigation />}
+        {isAuthenticated && <BottomNavigation />}
         </BrowserRouter>
     );
 }
