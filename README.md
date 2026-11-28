@@ -1,4 +1,3 @@
-
 # 🧠 3M – Mental Mind Management
 
 <p align="center">
@@ -88,6 +87,7 @@ To create a simple and accessible digital environment where people can express t
 
 Make sure you have installed:
 
+- [Backend](https://github.com/Dumrongrak/mental_health_be)
 - [Node.js](https://nodejs.org/)
 - npm (included with Node.js)
 - [Git](https://git-scm.com/)
