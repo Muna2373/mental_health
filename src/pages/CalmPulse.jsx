@@ -7,7 +7,7 @@ import InfoCard from "../components/calm/InfoCard.jsx";
 
 function CalmPulse() {
     return (
-        <div>
+        <div className="page_size">
            <TopNav/>
             <ModeBanner/>
             <Breathwidget/>

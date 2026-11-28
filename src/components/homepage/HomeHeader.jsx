@@ -26,7 +26,7 @@ function HomeHeader({user}) {
             <div className="streak_badge">
                 <FaFireFlameCurved/> 2 Days
             </div>
-            <h1>Good Morning, <span> {displayName} </span></h1>
+            <h1>Good Morning, <span> {displayName}. </span></h1>
             <p className="home_description"> Your mind deserves unhurried release. Take a deep breath</p>
         </div>
 

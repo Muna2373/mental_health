@@ -17,10 +17,10 @@ function BottomNavigation() {
                 <span>Vault</span>
             </NavLink>
 
-            <NavLink to="/game" className="nav-item">
+            {/*<NavLink to="/game" className="nav-item">
                 <Gamepad2 />
                 <span>Game</span>
-            </NavLink>
+            </NavLink>>*/}
 
             <NavLink to="/audio" className="nav-item">
                 <Music />

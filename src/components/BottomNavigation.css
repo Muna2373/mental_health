@@ -22,7 +22,7 @@
     flex-direction: column;
     align-items: center;
     gap: 5px;
-    color: #a9c5d9;
+    color: var(--text-nav);
     text-decoration: none;
     font-size: 12px;
 }
@@ -33,5 +33,5 @@
 }
 
 .nav-item.active {
-    color: #42d6b0;
+    color: var(--text-set);
 }
