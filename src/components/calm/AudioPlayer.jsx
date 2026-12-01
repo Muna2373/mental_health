@@ -2,7 +2,7 @@ import { useState, useRef } from "react";
 import { Volume2, VolumeX, RotateCcw, RotateCw, Pause, Play, Bell, BarChart2 } from "lucide-react";
 import "./CalmPulse.css";
 
-function AudioPlayerCard({isPlaying, setIsPlaying}) {
+function AudioPlayer({isPlaying, setIsPlaying}) {
     const [volume, setVolume] = useState(0.66);
     const [isMuted, setIsMuted] = useState(false);
     const audioRef = useRef(null);
@@ -137,4 +137,4 @@ function AudioPlayerCard({isPlaying, setIsPlaying}) {
     );
 }
 
-export default AudioPlayerCard;
+export default AudioPlayer;
