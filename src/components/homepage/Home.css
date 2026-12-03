@@ -7,7 +7,7 @@
 .home_header{
     color: #35C6B2;
     /*padding: 30px 80px;*/
-    padding: 30px 30px 0px;
+    padding: 30px 30px 0;
     display: flex;
     flex-direction: column;
     width: stretch;
@@ -432,4 +432,7 @@
 
 .vagus_content p {
     color: pink;
+}
+.home_header .streak_badge span {
+    color: black;
 }
