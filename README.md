@@ -1,4 +1,4 @@
-# 🧠 3M – Mental Mind Management
+<h1 align="center"> 3M – Moving Motivated Mediation </h1>
 
 <p align="center">
   <strong>Release Your Mind. Protect Your Privacy. Find Your Peace.</strong>
@@ -17,7 +17,7 @@
 
 ## 🌿 About the Project
 
-**3M (Mental Mind Management)** is a digital mental wellness application that provides users with a private space to express their thoughts, release emotional burdens, and find peace of mind.
+**3M (Moving Motivated Mediation)** is a digital mental wellness application that provides users with a private space to express their thoughts, release emotional burdens, and find peace of mind.
 
 The application introduces a **Digital Vault** concept where users can write down their thoughts and let them go through an automatic deletion and destruction feature.
 
@@ -58,26 +58,68 @@ To create a simple and accessible digital environment where people can express t
 ## 📂 Project Structure
 
 ```text
-3M-Mental-Health/
+mental_health/
 │
 ├── public/
-│
+│   ├── favicon.ico
+│   └── profile.jpg
 ├── src/
 │   ├── assets/
 │   ├── components/
+│   │   ├── calm/                    # CalmPulse components
+│   │   │   ├── AudioPlayer.jsx
+│   │   │   ├── Breathwidget.jsx
+|   │   │   ├── CalmPulse.css
+│   │   │   ├── InfoCard.jsx
+│   │   │   ├── MatricsDashboard.jsx
+│   │   │   ├── ModeBanner.jsx
+│   │   │   └── TopNav.jsx
+│   │   ├── homepage/                # Home page components
+│   │   │   ├── BurnVault.jsx
+│   │   │   ├── Home.css
+│   │   │   ├── HomeHeader.jsx
+│   │   │   └── MindfulPortals.jsx
+│   │   ├── login/                   # Login and registration components
+│   │   │   ├── FormField.jsx
+│   │   │   ├── LoginForm.jsx
+│   │   │   ├── LoginHeader.jsx
+│   │   │   ├── LoginPage.css
+│   │   │   ├── LoginPage.jsx
+│   │   │   ├── RegistrationPage.jsx
+│   │   │   └── RememberToggle.jsx
+│   │   ├── profile/                 # Profile page components
+│   │   │   ├── ProfilePage.css
+│   │   │   └── ProfilePage.jsx
+│   │   ├── vault/                   # Vault page components
+│   │   │   ├── AutodecayProtocal.jsx
+│   │   │   ├── SanctuaryCanvas.jsx
+│   │   │   ├── SomaticTags.jsx
+│   │   │   ├── Vault.css
+│   │   │   ├── VaultActionButtons.jsx
+│   │   │   ├── VaultHeader.jsx
+│   │   │   └── VaultTitle.jsx
+│   │   ├── BottomNavigation.jsx
+│   │   └── BottomNavigation.css   
+│   ├── pages/                       # Main application pages
+│   │   ├── Audio.jsx
+│   │   ├── CalmPulse.jsx
+│   │   ├── Game.jsx
+│   │   ├── Home.jsx
+│   │   ├── Loading.jsx
+│   │   ├── Profile.jsx
+│   │   └── Vault.jsx
 │   ├── App.jsx
 │   ├── App.css
 │   ├── index.css
 │   └── main.jsx
-│
 ├── index.html
 ├── package.json
+├── package-lock.json
+├── screenshots/
 ├── vite.config.js
 ├── eslint.config.js
 └── README.md
 ```
-
-> Note: Update this example structure to match your actual project.
 
 ---
 
@@ -87,23 +129,31 @@ To create a simple and accessible digital environment where people can express t
 
 Make sure you have installed:
 
-- [Backend](https://github.com/Dumrongrak/mental_health_be)
 - [Node.js](https://nodejs.org/)
 - npm (included with Node.js)
 - [Git](https://git-scm.com/)
+- Access to the [Backend Repository](https://github.com/Dumrongrak/mental_health_be)
+
+## 🔗 Backend Repository
+
+This project uses a separate backend service to handle API requests and data persistence:
+
+- **Backend Repository:** [mental_health_backend](https://github.com/Dumrongrak/mental_health_be)
+
+Make sure to set up and run the backend server alongside this frontend application for full functionality.
 
 ### Installation
 
 **1. Clone the Repository**
 
 ```bash
-git clone YOUR_REPOSITORY_URL
+git clone https://github.com/Muna2373/mental_health.git)
 ```
 
 **2. Navigate to the Project Folder**
 
 ```bash
-cd 3M-Mental-Health
+cd mental_health
 ```
 
 **3. Install Dependencies**
@@ -141,23 +191,23 @@ http://localhost:5173
 
 ## 📸 Application Screenshots
 
-### 🏠 Home Page
+### ⌛ Loading Screen
+<img src="screenshots/1.Loading.png" width="300">
 
-![Home Page](screenshots/home.png)
+### 🔓 Login Page
+<img src="screenshots/2.Login.png" width="300">
+
+### 🏠 Home Page
+<img src="screenshots/3.Home.png" width="300">
 
 ### 🔐 Digital Vault
-
-![Digital Vault](screenshots/vault.png)
+<img src="screenshots/4.Vault.png" width="300">
 
 ### 🧠 Mind Release
-
-![Mind Release](screenshots/mind-release.png)
+<img src="screenshots/5.Game.png" width="300">
 
 ### 📊 User Dashboard
-
-![User Dashboard](screenshots/dashboard.png)
-
-> Note: Add your actual screenshots to the `screenshots` folder.
+<img src="screenshots/6.Profile.png" width="300">
 
 ---
 
