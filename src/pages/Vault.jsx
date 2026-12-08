@@ -27,7 +27,8 @@ function Vault() {
             return ;  }
         const response = await fetch("http://localhost:5000/api/vault",{
         method:"POST",
-headers:{"Content-Type": "application/json",
+headers:
+    {"Content-Type": "application/json",
     Authorization: `Bearer ${token}`
 }, body: JSON.stringify({
                 text: text,

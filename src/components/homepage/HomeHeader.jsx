@@ -21,11 +21,6 @@ function HomeHeader({user}) {
     const [currentTime, setCurrentTime] = useState(0);
 
     useEffect(() => {
-        let timer;
-        timer = setInterval(() => {
-            setCurrentTime(Date.now());
-        }, 1000);
-
         const fetchFeelings = async () => {
             try {
                 const token = localStorage.getItem("token");
@@ -68,7 +63,7 @@ function HomeHeader({user}) {
 
         const refreshTimer = setInterval(fetchFeelings, 10000);
 
-        timer = setInterval(() => {
+        const timer = setInterval(() => {
             setCurrentTime(Date.now());
         }, 1000);
 

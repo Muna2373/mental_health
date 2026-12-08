@@ -1,4 +1,4 @@
-function BurnVault() {
+function BurnVault({ feelings = []}) {
     return (
         <div className="burn-vault">
             <div className="title">🔥 The Digital Burn Vault
@@ -63,7 +63,17 @@ function BurnVault() {
 
                         <div className="burn_titles">
                             <h4>Active Incineration Cycle</h4>
-                            <h3>Work Overload & Expectations</h3>
+                            {feelings.length>0 ?(
+                                feelings.map((feeling)=> (
+                                    <div key={feeling._id}>
+                                        <h3>{feeling.category}</h3>
+                                        <p className="burn_description">{feeling.text}
+                                        </p>
+                                    </div>
+                                ))
+                            ):(
+                                <p>No Active Feelings</p>
+                            )}
                         </div>
 
                         {/*<p className="burn_count">
@@ -71,12 +81,6 @@ function BurnVault() {
                         </p>*/}
 
                     </div>
-
-                    <p className="burn_description">
-                        Carrying client friction and unreasonable
-                        timelines through the weekend. Leaving...
-                    </p>
-
                     <div className="burn_progress_row">
                         <div className="burn_progress">
                             <div className="burn_progress_fill"></div>
